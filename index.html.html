@@ -599,7 +599,7 @@
       <p class="text-[var(--muted)] mb-10">Have a project in mind? Let's discuss how I can help you achieve your goals.</p>
 
       <div class="glass-card p-8 text-left">
-        <form class="space-y-6" onsubmit="event.preventDefault(); alert('Message sent successfully! I will get back to you soon.');">
+        <form class="space-y-6" onsubmit="event.preventDefault(); const f = this.querySelectorAll('input, select, textarea'); const s = 'Project enquiry: ' + f[2].value + ' from ' + f[0].value; const b = 'Name: ' + f[0].value + '\nEmail: ' + f[1].value + '\nService: ' + f[2].value + '\n\n' + f[3].value; window.location.href = 'mailto:katiyarvishal090@gmail.com?subject=' + encodeURIComponent(s) + '&amp;body=' + encodeURIComponent(b);">
           <div class="grid sm:grid-cols-2 gap-6">
             <div>
               <label class="text-sm text-[var(--muted)] mb-2 block">Your Name</label>
@@ -623,7 +623,7 @@
             <label class="text-sm text-[var(--muted)] mb-2 block">Project Details</label>
             <textarea rows="4" class="w-full bg-[var(--bg)] border border-[var(--border)] rounded-lg px-4 py-3 focus:outline-none focus:border-[var(--accent)] transition-colors resize-none" placeholder="Tell me about your project..."></textarea>
           </div>
-          <button type="submit" class="btn-main w-full justify-center">Send Message</button>
+          <button type="submit" class="btn-main w-full justify-center">Send by Email</button>
         </form>
       </div>
     </div>
